@@ -1,3 +1,3 @@
 * Vanilla JavaScript, CSS for styling
-* HTML, SVG, Canvas
-* D3
+* HTML for structure
+* D3, SVG, and Canvas for graphs
