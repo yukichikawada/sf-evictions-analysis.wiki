@@ -2,7 +2,7 @@ Welcome to the sf-evictions-analysis wiki!
 
 ### Proposal
 
-[SF-Evictions-Analysis](#) link isn't set yet.
+[SF-Evictions-Analysis](#) (link isn't set yet.)
 
 * Functionality & MVP List
 * Wireframes
